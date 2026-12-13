@@ -1,0 +1,10 @@
+# Title: NEWT Required Permissive  list
+# Description: All the TCP ports that NEWT Business Phone System requires permissive access to.
+# Note: List is updated as needed.
+# Homepage: https://github.com/scalogic/Newt
+# Disclaimer: https://github.com/scalogic/Newt/main/README.md#disclaimer
+# Last modified: 13 Dec 2026 19:00 UTC
+# Version: 2026.1213.1900.2
+5060
+5061
+443
