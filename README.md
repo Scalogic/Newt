@@ -4,6 +4,11 @@ Find the Technical details and network addresses and ports listed herein for suc
 These lists are intended for Newt Partners. 
 
 ---
+:blue_book:   [NEWT IP List](https://scalogic.ca/lists/Newt-Permissive-Addresses.txt)
+:green_book:  [NEWT UDP Ports List](https://scalogic.ca/lists/Newt-Permissive-UDP-list.txt)
+:orange_book: [NEWT TCP Ports List](https://scalogic.ca/lists/Newt-Permissive-TCP-list.txt)
+
+---
 
 > [!NOTE]
 > > Be sure that nothing in the network ( i.e.. firewall or wifi device setting ) is blocking **RTP ( Real-time Transport Protocol ) or SRTP ( Secure Real-time Transport Protocol )**. These are protocols for delivering voice services. Blocking RTP or SRTP within the network supporting the voice services will render any VoIP solution dysfunctional.
